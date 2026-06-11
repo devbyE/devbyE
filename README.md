@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Efrem 👋
 
-<!--
-**devbyE/devbyE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an application developer focused on front-end development, practical software, and turning messy information into tools people actually want to use.
 
-Here are some ideas to get you started:
+I work with React, TypeScript, JavaScript, Python, and C. I'm also pursuing my M.S. in Computer Science at Georgetown University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm especially interested in artificial intelligence — how it works, how it can support developers, and how to build useful AI-powered systems from the ground up.
+
+## Current focus
+
+- React + TypeScript
+- Front-end development
+- Systems programming in C
+- AI-assisted developer tools
+- Learning and building new AI systems
+- Creative portfolio projects
+
+## Featured projects
+
+- 404 Arcade Game
+- Systems Programming Shell
+- Developer Portfolio
